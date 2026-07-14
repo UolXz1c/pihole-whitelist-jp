@@ -1,0 +1,216 @@
+# ===== Google =====
+google.com
+www.google.com
+googleapis.com
+www.googleapis.com
+gstatic.com
+ytimg.com
+youtube.com
+www.youtube.com
+youtu.be
+googlevideo.com
+clients.google.com
+clients2.google.com
+clients3.google.com
+clients4.google.com
+android.clients.google.com
+connectivitycheck.gstatic.com
+connectivitycheck.android.com
+dl.google.com
+fonts.googleapis.com
+fonts.gstatic.com
+
+# ===== Microsoft =====
+microsoft.com
+www.microsoft.com
+login.microsoftonline.com
+login.live.com
+office.com
+office365.com
+outlook.office365.com
+windowsupdate.com
+update.microsoft.com
+download.windowsupdate.com
+dl.delivery.mp.microsoft.com
+displaycatalog.mp.microsoft.com
+msedge.api.cdp.microsoft.com
+msftconnecttest.com
+msftncsi.com
+
+# ===== Apple =====
+apple.com
+www.apple.com
+appleid.apple.com
+icloud.com
+apps.apple.com
+itunes.apple.com
+mzstatic.com
+s.mzstatic.com
+captive.apple.com
+gsp1.apple.com
+
+# ===== GitHub =====
+github.com
+api.github.com
+raw.githubusercontent.com
+githubusercontent.com
+objects.githubusercontent.com
+githubassets.com
+
+# ===== OpenAI =====
+chatgpt.com
+openai.com
+oaistatic.com
+auth.openai.com
+
+# ===== Anthropic =====
+claude.ai
+anthropic.com
+
+# ===== Google Gemini =====
+gemini.google.com
+aistudio.google.com
+
+# ===== Docker =====
+docker.com
+docker.io
+registry-1.docker.io
+hub.docker.com
+
+# ===== Linux =====
+alpinelinux.org
+dl-cdn.alpinelinux.org
+debian.org
+ubuntu.com
+archive.ubuntu.com
+security.ubuntu.com
+
+# ===== VS Code =====
+code.visualstudio.com
+marketplace.visualstudio.com
+
+# ===== Python =====
+python.org
+pypi.org
+files.pythonhosted.org
+
+# ===== Node =====
+npmjs.org
+registry.npmjs.org
+
+# ===== Git =====
+git-scm.com
+
+# ===== Discord =====
+discord.com
+discord.gg
+discordapp.com
+discordcdn.com
+
+# ===== LINE =====
+line.me
+line.naver.jp
+
+# ===== Signal =====
+signal.org
+chat.signal.org
+storage.signal.org
+cdn.signal.org
+
+# ===== WhatsApp =====
+whatsapp.com
+whatsapp.net
+wa.me
+
+# ===== Reddit =====
+reddit.com
+www.reddit.com
+redd.it
+redditstatic.com
+redditmedia.com
+www.redditmedia.com
+styles.redditmedia.com
+
+# ===== X =====
+x.com
+twitter.com
+api.twitter.com
+upload.twitter.com
+mobile.twitter.com
+twimg.com
+
+# ===== Facebook =====
+facebook.com
+www.facebook.com
+fbcdn.net
+messenger.com
+
+# ===== Instagram =====
+instagram.com
+cdninstagram.com
+
+# ===== Spotify =====
+spotify.com
+scdn.co
+spclient.wg.spotify.com
+
+# ===== Steam =====
+steampowered.com
+steamcommunity.com
+steamstatic.com
+steamcontent.com
+steamserver.net
+
+# ===== Epic Games =====
+epicgames.com
+store.epicgames.com
+
+# ===== Nintendo =====
+nintendo.com
+nintendo.net
+accounts.nintendo.com
+
+# ===== PlayStation =====
+playstation.com
+api.playstation.com
+sonyentertainmentnetwork.com
+
+# ===== Xbox =====
+xbox.com
+xboxlive.com
+
+# ===== Amazon =====
+amazon.co.jp
+amazon.com
+amazonaws.com
+
+# ===== Rakuten =====
+rakuten.co.jp
+
+# ===== Yahoo Japan =====
+yahoo.co.jp
+
+# ===== Mercari =====
+mercari.com
+mercari.jp
+
+# ===== Zoom =====
+zoom.us
+
+# ===== Teams =====
+teams.microsoft.com
+
+# ===== Slack =====
+slack.com
+
+# ===== NTP =====
+pool.ntp.org
+time.google.com
+time.cloudflare.com
+
+# ===== Captive Portal =====
+connectivitycheck.android.com
+connectivitycheck.gstatic.com
+msftconnecttest.com
+msftncsi.com
+captive.apple.com
